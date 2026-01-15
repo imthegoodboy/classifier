@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentimood - AI Emotion Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <div class="glass-card">
+            <h1>Sentimood</h1>
+            <p class="subtitle">Discover the emotion behind your words.</p>
+            
+            <div class="input-group">
+                <textarea id="textInput" placeholder="Type something here (e.g., 'I am extremely happy today!')..." spellcheck="false"></textarea>
+            </div>
+
+            <button id="analyzeBtn" onclick="analyzeSentiment()">
+                <span class="btn-text">Analyze Mood</span>
+                <div class="btn-glow"></div>
+            </button>
+
+            <div id="resultArea" class="result-hidden">
+                <div class="loader" id="loader"></div>
+                <div id="resultContent">
+                    <span class="emoji" id="emotionEmoji">🤔</span>
+                    <h2 id="emotionLabel">Neutral</h2>
+                    <div class="confidence-bar-bg">
+                        <div class="confidence-bar-fill" id="confidenceBar"></div>
+                    </div>
+                    <p class="confidence-text">Confidence: <span id="confidenceScore">0%</span></p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
